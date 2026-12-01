@@ -1,10 +1,11 @@
 # Python 3.13 + Java 17 ou 21 (requis par Spark 4)
-# Windows uniquement : winutils.exe + hadoop.dll dans C:\hadoop\bin (pour que Spark puisse écrire des fichiers)
+# Pas besoin de Hadoop / winutils sous Windows : les CSV sont écrits par pyarrow, pas par Spark
 
 # Spark
 pyspark==4.0.5
 
-# Manipulation des données (pandas, numpy et pyarrow sont aussi requis par pyspark pour .toPandas())
+# Manipulation des données (pandas, numpy et pyarrow sont aussi requis par pyspark pour .toPandas() / .toArrow())
+# pyarrow : écriture des CSV (save_csv dans exploration.ipynb)
 pandas==2.3.3
 numpy==2.3.5
 pyarrow==21.0.0
